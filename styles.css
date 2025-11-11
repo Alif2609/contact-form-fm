@@ -115,6 +115,7 @@ main {
 }
 
 .radio-grid {
+  margin-bottom: 0.75rem;
   display: grid;
   grid-template-columns: 1fr;
   grid-template-rows: 50px 50px;
@@ -201,8 +202,9 @@ main {
 }
 
 .input-group .error-border {
-  border: 1px solid --clr-red;
+  border-color: var(--clr-red);
 }
+
 
 input:user-invalid {
   border-color: var(--clr-red);
@@ -243,3 +245,4 @@ input:user-invalid {
     margin-bottom: 3rem;
   }
 }
+
