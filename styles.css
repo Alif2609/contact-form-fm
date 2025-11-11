@@ -1,0 +1,245 @@
+@import url("https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&display=swap");
+
+:root {
+  --clr-white: hsl(0, 0%, 100%);
+  --clr-grey-500: hsl(186, 15%, 59%);
+  --clr-grey-900: hsl(187, 24%, 22%);
+  --clr-green-200: hsl(148, 38%, 91%);
+  --clr-green-600: hsl(169, 82%, 27%);
+  --clr-red: hsl(0, 66%, 54%);
+
+  --font-primary: "Karla", sans-serif;
+
+  --font-weight-regular: 400;
+  --font-weight-bold: 700;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  font: inherit;
+}
+
+html {
+  hanging-punctuation: first last;
+}
+
+body {
+  min-height: 100vh;
+  padding: 1rem;
+  background: var(--clr-green-200);
+  font-family: var(--font-primary);
+  font-size: 16px;
+  color: var(--clr-grey-900);
+}
+
+button {
+  cursor: pointer;
+  border: none;
+}
+
+h1 {
+  text-wrap: balance;
+}
+
+p {
+  max-width: 75ch;
+  text-wrap: pretty;
+}
+
+input {
+  cursor: pointer;
+}
+
+main {
+  max-width: 720px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  background: var(--clr-white);
+  border-radius: 10px;
+  container-type: inline-size;
+  container-name: form-container;
+}
+
+.heading {
+  margin-bottom: 1.5rem;
+  font-size: 2rem;
+  font-weight: var(--font-weight-bold);
+}
+
+.form {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: auto;
+}
+
+.name-grid {
+  margin-bottom: 2rem;
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: auto;
+  gap: 2rem;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.input-group input {
+  height: 50px;
+  width: 100%;
+  border: 1px solid var(--clr-grey-500);
+  border-radius: 5px;
+  padding: 0 1rem;
+  &:focus {
+    outline: 1px solid var(--clr-green-600);
+  }
+}
+
+.email-group,
+.radio-wrapper,
+.checkbox-wrapper {
+  margin-bottom: 2rem;
+}
+
+.radio-wrapper p {
+  margin-bottom: 1rem;
+}
+
+.radio-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: 50px 50px;
+  gap: 1rem;
+}
+
+.radio-group {
+  padding-left: 2rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  border: 1px solid var(--clr-grey-500);
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.radio-group:has(input:checked) {
+  background: var(--clr-green-200);
+  border: 1px solid var(--clr-green-600);
+}
+
+.radio-group span {
+  font-size: 1.125rem;
+}
+
+.radio-group input {
+  width: 20px;
+  height: 20px;
+  accent-color: var(--clr-green-600);
+}
+
+.textarea-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.textarea-group textarea {
+  min-height: 250px;
+  padding: 1rem;
+  border: 1px solid var(--clr-grey-500);
+  border-radius: 5px;
+  resize: none;
+  &:focus {
+    outline: none;
+  }
+}
+
+.checkbox-group {
+  margin: 2.5rem 0 0.75rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.checkbox-group input {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--clr-green-600);
+}
+
+.checkbox-group label {
+  cursor: pointer;
+}
+
+.submit-btn {
+  padding: 1rem 0;
+  background: var(--clr-green-600);
+  color: var(--clr-white);
+  border-radius: 5px;
+  transition: background 0.3s ease-in-out;
+  &:hover {
+    background: var(--clr-grey-900);
+  }
+}
+
+.error-message {
+  display: none;
+}
+
+.error-message {
+  color: var(--clr-red);
+  font-size: 0.875rem;
+}
+
+.input-group .error-border {
+  border: 1px solid --clr-red;
+}
+
+input:user-invalid {
+  border-color: var(--clr-red);
+}
+
+.attribution a {
+  color: var(--clr-green-600);
+  font-weight: var(--font-weight-bold);
+  &:hover {
+    text-decoration: underline;
+  }
+}
+
+@media only screen and (min-width: 600px) {
+  main {
+    padding: 2rem 2.5rem;
+  }
+
+  .name-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+  }
+
+  .radio-grid {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 50px;
+    gap: 1rem;
+  }
+
+  .textarea-group textarea {
+    min-height: 150px;
+  }
+  .checkbox-group {
+    margin: 3rem 0 0.75rem;
+  }
+
+  .checkbox-wrapper {
+    margin-bottom: 3rem;
+  }
+}

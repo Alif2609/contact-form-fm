@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | Contact form</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <h1 class="heading">Contact Us</h1>
+      <form action="" class="form" novalidate>
+        <div class="name-grid">
+          <div class="input-group">
+            <label for="fname">First Name</label>
+            <input type="text" id="fname" name="fname" required />
+            <span class="error-message">This field is required</span>
+          </div>
+          <div class="input-group">
+            <label for="lname">Last Name</label>
+            <input type="text" id="lname" name="lname" required />
+            <span class="error-message">This field is required</span>
+          </div>
+        </div>
+        <div class="input-group email-group">
+          <label for="email">Email Address</label>
+          <input type="text" id="email" name="email" required />
+          <span class="error-message">Please enter a valid email address</span>
+        </div>
+        <div class="radio-wrapper">
+          <p>Query Type</p>
+          <div class="radio-grid">
+            <label class="radio-group">
+              <input
+                type="radio"
+                name="query"
+                value="general-inquiry"
+                required
+              />
+              <span>General Inquiry</span>
+            </label>
+            <label class="radio-group">
+              <input
+                type="radio"
+                name="query"
+                value="support-request"
+                required
+              />
+              <span>Support Request</span>
+            </label>
+          </div>
+          <span class="error-message">Please select a query type</span>
+        </div>
+        <div class="textarea-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" required></textarea>
+          <span class="error-message">This field is required</span>
+        </div>
+        <div class="checkbox-wrapper">
+          <div class="checkbox-group">
+            <input type="checkbox" id="checkbox" name="checkbox" required />
+            <label for="checkbox"
+              >I consent to being contacted by the team</label
+            >
+          </div>
+          <span class="error-message"
+            >To submit this form, please consent to being contacted</span
+          >
+        </div>
+        <button type="submit" class="submit-btn">Submit</button>
+      </form>
+    </main>
+
+    <div class="attribution">
+      Challenge by
+      <a href="https://www.frontendmentor.io?ref=challenge" target="_blank"
+        >Frontend Mentor</a
+      >. Coded by
+      <a href="https://github.com/Alif2609" target="_blank">Mohamad Alif</a>.
+    </div>
+  </body>
+</html>
